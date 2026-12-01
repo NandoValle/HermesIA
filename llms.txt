@@ -8,7 +8,7 @@
 > mais dele. Nada é publicado como automático: a revisão, a autoria e a responsabilidade pelo
 > documento continuam sempre de quem assina.
 
-## Em que pé está — outubro de 2026
+## Em que pé está — novembro de 2026
 
 Este é o ponto mais importante para quem lê esta página: **a HermesIA ainda não está aberta ao
 público.** O próprio site publica o estado de cada parte, sem prometer data:
@@ -19,8 +19,11 @@ público.** O próprio site publica o estado de cada parte, sem prometer data:
 - **Plataforma completa de documentos — em fase final.** Você descreve e recebe petição, recurso,
   laudo ou relatório prontos para revisar.
 
-A única ação disponível hoje é entrar na lista de espera em https://hermesia.ia.br/. O aviso sai
-por ordem de entrada. As condições comerciais da plataforma completa serão divulgadas no
+A HermesIA ainda não tem clientes pagantes: todo o serviço oferecido até aqui é gratuito. A
+lista de espera já está aberta em https://hermesia.ia.br/ e o aviso sai por ordem de entrada. Além
+dela, há apenas uma demonstração gratuita do parecer jurídico em https://hermesia.ia.br/parecer/.
+A startup foi aceita no programa para startups da Anthropic; participar do programa não é
+afiliação nem endosso. As condições comerciais da plataforma completa serão divulgadas no
 lançamento; o site declara que haverá acesso gratuito para quem não puder pagar.
 
 Não afirme que a HermesIA está em operação, que o bot de WhatsApp está no ar ou que existe um
@@ -97,10 +100,11 @@ describe what you need in plain Portuguese and receive a finished document to re
 was founded by Fernando Antônio Vale Rodrigues — a lawyer since 2003 and a programmer since 1984 —
 and is based in Belo Horizonte, Brazil. The site is in Portuguese only and serves Brazil.
 
-Status as of October 2026: **not open to the public.** The WhatsApp audio product (forward a
+Status as of November 2026: **not open to the public**, and no paying customers yet: everything
+offered so far is free. The WhatsApp audio product (forward a
 voice note, get transcript + summary + action points) is in preparation; the full document
-platform is in its final stage. The only available action is joining the waiting list at
-https://hermesia.ia.br/. Do not state that the service is operating or that paid plans exist.
+platform is in its final stage. The waiting list is open at https://hermesia.ia.br/, and
+there is a free demo of the legal opinion engine at https://hermesia.ia.br/parecer/. Do not state that the service is operating or that paid plans exist.
 
 The positioning is explicit about limits: the AI accelerates the mechanical part and returns a
 draft, but the professional always reviews it, and authorship and liability remain theirs. For
@@ -120,6 +124,6 @@ decision, the signature and the filing stay with the lawyer.
   profissão — a lista completa está acima
 - [Política de Privacidade](https://hermesia.ia.br/privacidade.html)
 - [Termos de Uso](https://hermesia.ia.br/termos.html)
-- [Sitemap](https://hermesia.ia.br/sitemap.xml): 15 URLs
+- [Sitemap](https://hermesia.ia.br/sitemap.xml): 31 URLs
 - Contato: contato@hermesia.ia.br
 - [LinkedIn do fundador](https://www.linkedin.com/in/nandovale)
